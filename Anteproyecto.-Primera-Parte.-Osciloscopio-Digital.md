@@ -7,7 +7,7 @@ de Processing se elaborara la interfaz grafica para la visualización de las se�
 ![demoqe128](https://user-images.githubusercontent.com/55710626/66013029-9c00bf00-e497-11e9-8d8e-32e57fdd5e3d.jpg)
 Figura N°1. Microcontrolador DEMOQE128.
 
-        Para la parte de firmware en la Adquision de señales, se utilizara el microcontrolador DEMOQE128 y
+Para la parte de firmware en la Adquision de señales, se utilizara el microcontrolador DEMOQE128 y
 la programación a implementar será en lenguaje C, en entorno CodeWarrior con Processor Expert de Metrowerk. 
 Versión 10.x. En la parte de Hardware de la Adquisión de datos se implementará una configuración circuital
 utilizando el integrado LM324N para los canales analógicos y el 74F04 para los canales Digitales. Para la 
@@ -21,10 +21,7 @@ Figura N°2. Entorno de visualización CodeWarrior.
 
 Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
 
-        Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas 
-deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada
- haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación
- de Java.
+Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
 
 ![Entorno de visualización de Processing](https://user-images.githubusercontent.com/55710626/66013796-84770580-e49a-11e9-8d71-0c765d677b45.jpg)
 
