@@ -38,13 +38,5 @@ Figura N°7. Esquemático de la Adquisión de Canales Digitales.
 ![Datasheets integrados LM324N y 74F04](https://user-images.githubusercontent.com/55710626/66014301-55fa2a00-e49c-11e9-817f-cc8f6c8649fa.jpg)
 Figura N°8. Datasheets integrados LM324N y 74F04.
 
-
-
-
-
-
-
-
-
-
-
+![Esquemático circuital de la fuente regulada de 5vols](https://user-images.githubusercontent.com/55710626/66014359-a5d8f100-e49c-11e9-8ccd-2239a864cf9f.jpg)
+Figura N°9. Esquemático circuital de la fuente regulada de 5vols.
