@@ -27,8 +27,7 @@ Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mi
 
 Figura N°4. Entorno de visualización de Processing.
 
-        La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), 
-se utilizarán los siguientes componentes.
+La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), se utilizarán los siguientes componentes.
 ![Componentes de los canales de Adquisión](https://user-images.githubusercontent.com/55710626/66013867-dae44400-e49a-11e9-90ae-ed285499a99b.jpg)
 
 Tabla N°1. Componentes de los canales de Adquisión.
@@ -57,9 +56,7 @@ Figura N°8. Datasheets integrados LM324N y 74F04.
 
 Figura N°9. Esquemático circuital de la fuente regulada de 5vols.
 
-        Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 
-en CodeWarrior se elaboro un código de prueba básico y sencillo. En este caso encender
- y apagar los leds que se encuentran en los pines PTCs.
+Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 en CodeWarrior se elaboro un código de prueba básico y sencillo. En este caso encender y apagar los leds que se encuentran en los pines PTCs.
 
 /* ###################################################################
 **     Filename    : main.c
