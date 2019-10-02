@@ -70,4 +70,5 @@ Figura N°9. Esquemático circuital de la fuente regulada de 5vols.
 Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 en CodeWarrior se elaboró un código de prueba básico y sencillo. En este caso encender y apagar los leds que se encuentran en los pines PTCs. En el Link mostrado a continuación se observan os códigos utilizados.
 
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/main.c
+https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/Events.h
 
