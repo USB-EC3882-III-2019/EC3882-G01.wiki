@@ -28,6 +28,10 @@ Tabla N°2. Componentes de la fuente regulada de 5vols.
 
 ![Componentes suministrados en el laboratorio y DEMOQE128](https://user-images.githubusercontent.com/55710626/66014032-580fb900-e49b-11e9-89bc-ff508fca7e04.jpg)
 Figura N°5. Componentes suministrados en el laboratorio y DEMOQE128.
+![Esquemático de la Adquisión de Canales Analógicos](https://user-images.githubusercontent.com/55710626/66014132-ad4bca80-e49b-11e9-8ab1-305427f46fb7.jpg)
+Figura N°6. Esquemático de la Adquisión de Canales Analógicos.
+
+
 
 
 
