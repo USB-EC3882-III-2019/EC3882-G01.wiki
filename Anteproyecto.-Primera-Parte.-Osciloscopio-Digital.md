@@ -35,6 +35,9 @@ Figura N°6. Esquemático de la Adquisión de Canales Analógicos.
 ![Esquemático de la Adquisión de Canales Digitales](https://user-images.githubusercontent.com/55710626/66014207-f26ffc80-e49b-11e9-837c-0cab8dd0f54a.jpg)
 Figura N°7. Esquemático de la Adquisión de Canales Digitales.
 
+![Datasheets integrados LM324N y 74F04](https://user-images.githubusercontent.com/55710626/66014301-55fa2a00-e49c-11e9-817f-cc8f6c8649fa.jpg)
+Figura N°8. Datasheets integrados LM324N y 74F04.
+
 
 
 
