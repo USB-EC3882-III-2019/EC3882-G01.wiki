@@ -13,7 +13,8 @@ Figura N°1. Microcontrolador DEMOQE128.
 
 ## Diagrama de Bloques ##
 
-
+![diagrama de flujos](https://user-images.githubusercontent.com/55710626/66068227-3524e980-e51b-11e9-84ed-bf33626a4c22.jpg)
+Esquema N°1. Diagrama de Flujo.
 ![Diagrama del Sistema de Adquisión de señales a implementar](https://user-images.githubusercontent.com/55710626/66013722-42e65a80-e49a-11e9-870e-04e74df95e55.jpg)
 Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
 
@@ -66,5 +67,5 @@ Figura N°8. Datasheets integrados LM324N y 74F04.
 Figura N°9. Esquemático circuital de la fuente regulada de 5vols.
 
 ## Avance Firmware ##
-Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 en CodeWarrior se elaboro un código de prueba básico y sencillo. En este caso encender y apagar los leds que se encuentran en los pines PTCs.
- 
+Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 en CodeWarrior se elaboró un código de prueba básico y sencillo. En este caso encender y apagar los leds que se encuentran en los pines PTCs.
+
