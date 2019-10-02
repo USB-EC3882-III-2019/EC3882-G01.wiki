@@ -1,4 +1,9 @@
                          Anteproyecto. Primera Parte. Osciloscopio Digital.
+## Descripcion ## 
+## Objetivos ##
+## Diagrama de Bloques ##
+## Materiales ##
+## Avance Firmware ##
 
 La primera parte del proyecto consiste en la creacion de un osciloscopio digital.Dicho osciloscopio
 tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación
