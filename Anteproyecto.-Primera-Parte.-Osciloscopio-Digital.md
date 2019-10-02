@@ -12,6 +12,8 @@ Figura N°1. Microcontrolador DEMOQE128.
 * Elaborar y diseñar una interfaz gráfica que permita visualizar las señales en tiempo real que provienen del microcontrolador.
 
 ## Diagrama de Bloques ##
+
+
 ![Diagrama del Sistema de Adquisión de señales a implementar](https://user-images.githubusercontent.com/55710626/66013722-42e65a80-e49a-11e9-870e-04e74df95e55.jpg)
 
 Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
