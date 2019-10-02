@@ -1,10 +1,13 @@
                                       Anteproyecto. Primera Parte. Osciloscopio Digital.
 
 
-    La primera parte del proyecto consiste en la creación de un osciloscopio digital. Dicho osciloscopio tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación de Processing se elaborara la interfaz grafica para la visualización de las señales en tiempo real. 
+        La primera parte del proyecto consiste en la creación de un osciloscopio digital. Dicho osciloscopio tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación de Processing se elaborara la interfaz grafica para la visualización de las señales en tiempo real. 
 
-    Para la parte del Firmware en la Adquisión de señales, se utilizará el microcontrolador DEMOQE128 y la programación a implementar será en lenguaje C, en entorno CodeWarrior con Processor Expert de Metrowerk. Versión 10.x. En la parte de Hardware de la Adquisión de datos se implementará una configuración circuital utilizando el integrado LM324N para los canales analógicos y el 74F04 para los canales Digitales. Para la alimentación del circuito se implementará una fuente regulada de 5Vols utilizando el transistor LM29OCT.
+![demoqe128](https://user-images.githubusercontent.com/55710626/66013029-9c00bf00-e497-11e9-8d8e-32e57fdd5e3d.jpg)
+Figura N°1. Microcontrolador DEMOQE128.
 
-    Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
+        Para la parte del Firmware en la Adquisión de señales, se utilizará el microcontrolador DEMOQE128 y la programación a implementar será en lenguaje C, en entorno CodeWarrior con Processor Expert de Metrowerk. Versión 10.x. En la parte de Hardware de la Adquisión de datos se implementará una configuración circuital utilizando el integrado LM324N para los canales analógicos y el 74F04 para los canales Digitales. Para la alimentación del circuito se implementará una fuente regulada de 5Vols utilizando el transistor LM29OCT.
+
+        Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
 
 
