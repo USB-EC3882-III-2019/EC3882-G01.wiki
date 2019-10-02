@@ -16,7 +16,8 @@ Figura N°1. Microcontrolador DEMOQE128.
 ![diagrama de flujos](https://user-images.githubusercontent.com/55710626/66068227-3524e980-e51b-11e9-84ed-bf33626a4c22.jpg)
 Esquema N°1. Diagrama de Flujo.
 ![Diagrama del Sistema de Adquisión de señales a implementar](https://user-images.githubusercontent.com/55710626/66013722-42e65a80-e49a-11e9-870e-04e74df95e55.jpg)
-Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
+
+Figura N°2. Diagrama del Sistema de Adquisión de señales a implementar.
 
 
 Para la parte de firmware en la Adquision de señales, se utilizara el microcontrolador DEMOQE128 y
@@ -27,7 +28,7 @@ alimentación del circuito se implementará una fuente regulada de 5Vols utiliza
 
 ![Entorno de visualización CodeWarrior](https://user-images.githubusercontent.com/55710626/66013581-c0f63180-e499-11e9-8538-847d4017574a.jpg)
 
-Figura N°2. Entorno de visualización CodeWarrior.
+Figura N°3. Entorno de visualización CodeWarrior.
 
 
 Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
