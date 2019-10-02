@@ -26,6 +26,10 @@ Tabla N°1. Componentes de los canales de Adquisión.
 ![Componentes de la fuente regulada de 5vols](https://user-images.githubusercontent.com/55710626/66013972-17b03b00-e49b-11e9-9673-ae108a4f4b74.jpg)
 Tabla N°2. Componentes de la fuente regulada de 5vols.
 
+![Componentes suministrados en el laboratorio y DEMOQE128](https://user-images.githubusercontent.com/55710626/66014032-580fb900-e49b-11e9-89bc-ff508fca7e04.jpg)
+Figura N°5. Componentes suministrados en el laboratorio y DEMOQE128.
+
+
 
 
 
