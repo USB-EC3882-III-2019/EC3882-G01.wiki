@@ -1,4 +1,4 @@
-                        ### Anteproyecto. Primera Parte. Osciloscopio Digital. ### 
+### Anteproyecto. Primera Parte. Osciloscopio Digital. ### 
 ## Descripcion ## 
 ## Objetivos ##
 ## Diagrama de Bloques ##
