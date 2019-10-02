@@ -16,4 +16,9 @@ Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
 
         Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
 
+![Entorno de visualización de Processing](https://user-images.githubusercontent.com/55710626/66013796-84770580-e49a-11e9-8d71-0c765d677b45.jpg)
+Figura N°4. Entorno de visualización de Processing.
+
+        La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), se utilizarán los siguientes componentes.
+
 
