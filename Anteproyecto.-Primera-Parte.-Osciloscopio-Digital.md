@@ -8,7 +8,7 @@ de Processing se elaborara la interfaz grafica para la visualización de las se�
 Figura N°1. Microcontrolador DEMOQE128.
 
 ## Objetivos ##
-* Diseñar, 
+* Diseñar y montar un sistema de adquision y procesamiento de señales que contengan dos canales analogicos y dos canales digitales.
 
 ## Diagrama de Bloques ##
 ![Diagrama del Sistema de Adquisión de señales a implementar](https://user-images.githubusercontent.com/55710626/66013722-42e65a80-e49a-11e9-870e-04e74df95e55.jpg)
