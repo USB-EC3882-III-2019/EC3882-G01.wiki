@@ -20,5 +20,9 @@ Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
 Figura N°4. Entorno de visualización de Processing.
 
         La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), se utilizarán los siguientes componentes.
+![Componentes de los canales de Adquisión](https://user-images.githubusercontent.com/55710626/66013867-dae44400-e49a-11e9-90ae-ed285499a99b.jpg)
+Tabla N°1. Componentes de los canales de Adquisión.
+
+
 
 
