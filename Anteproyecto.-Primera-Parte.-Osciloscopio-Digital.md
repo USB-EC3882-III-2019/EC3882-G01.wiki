@@ -1,14 +1,15 @@
 # Anteproyecto. Primera Parte. Osciloscopio Digital. #
 
 ## Descripción ## 
-La primera parte del proyecto consiste en la creacion de un osciloscopio digital. Dicho osciloscopio
-tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación
-de Processing se elaborara la interfaz grafica para la visualización de las señales en tiempo real. 
+La primera parte del proyecto consiste en la creación de un osciloscopio digital empleando un sistema de Adquisición de señales analógicas la cual sera procesada por el microcontrolador DEMOQE128 y mediante la utilización del Lenguaje de Programación de Processing se elaborará la interfaz grafica para la visualización de las señales en tiempo real. 
 ![demoqe128](https://user-images.githubusercontent.com/55710626/66013029-9c00bf00-e497-11e9-8d8e-32e57fdd5e3d.jpg)
 Figura N°1. Microcontrolador DEMOQE128.
 
 ## Objetivos ##
-* Diseñar y montar un sistema de adquision y procesamiento de señales que contengan dos canales analogicos y dos canales digitales.
+* Diseñar, simular y montar un sistema de adquisión y procesamiento de señales señales analogicas. 
+* Implementar el microcontrolador DEMOQE128 y el entorno de programación de CodeWarrior para la adquision de la señal digital
+* Acondicionamiento de un protocolo de comunicación que vincule el microcontrolador y la computadora.
+* Elaborar y diseñar una interfaz gráfica que permita visualizar las señales en tiempo real que provienen del microcontrolador.
 
 ## Diagrama de Bloques ##
 ![Diagrama del Sistema de Adquisión de señales a implementar](https://user-images.githubusercontent.com/55710626/66013722-42e65a80-e49a-11e9-870e-04e74df95e55.jpg)
