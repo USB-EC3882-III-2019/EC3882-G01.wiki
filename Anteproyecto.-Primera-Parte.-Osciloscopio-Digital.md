@@ -1,19 +1,18 @@
                          Anteproyecto. Primera Parte. Osciloscopio Digital.
 
  
-la primera parte del proyecto consiste en la creacion de un osciloscopio digital.Dicho osciloscopio
+        La primera parte del proyecto consiste en la creacion de un osciloscopio digital.Dicho osciloscopio
 tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación
 de Processing se elaborara la interfaz grafica para la visualización de las señales en tiempo real. 
 
 ![demoqe128](https://user-images.githubusercontent.com/55710626/66013029-9c00bf00-e497-11e9-8d8e-32e57fdd5e3d.jpg)
 Figura N°1. Microcontrolador DEMOQE128.
 
-        Para la parte del Firmware en la Adquisión de señales, se utilizará el microcontrolador
- DEMOQE128 y la programación a implementar será en lenguaje C, en entorno CodeWarrior con Processor
- Expert de Metrowerk. Versión 10.x. En la parte de Hardware de la Adquisión de datos se implementará
- una configuración circuital utilizando el integrado LM324N para los canales analógicos y el 74F04 
-para los canales Digitales. Para la alimentación del circuito se implementará una fuente regulada 
-de 5Vols utilizando el transistor LM29OCT.
+        Para la parte de firmware en la Adquision de señales, se utilizara el microcontrolador DEMOQE128 y
+la programación a implementar será en lenguaje C, en entorno CodeWarrior con Processor Expert de Metrowerk. 
+Versión 10.x. En la parte de Hardware de la Adquisión de datos se implementará una configuración circuital
+utilizando el integrado LM324N para los canales analógicos y el 74F04 para los canales Digitales. Para la 
+alimentación del circuito se implementará una fuente regulada de 5Vols utilizando el transistor LM29OCT.
 
 ![Entorno de visualización CodeWarrior](https://user-images.githubusercontent.com/55710626/66013581-c0f63180-e499-11e9-8538-847d4017574a.jpg)
 
