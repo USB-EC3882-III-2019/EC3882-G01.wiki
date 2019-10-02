@@ -1,7 +1,10 @@
                                       Anteproyecto. Primera Parte. Osciloscopio Digital.
 
 
-        La primera parte del proyecto consiste en la creación de un osciloscopio digital. Dicho osciloscopio tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación de Processing se elaborara la interfaz grafica para la visualización de las señales en tiempo real. 
+        La primera parte del proyecto consiste en la creación de un osciloscopio digital. 
+Dicho osciloscopio tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización
+del Lenguaje de Programación de Processing se elaborara la interfaz grafica para la visualización
+de las señales en tiempo real. 
 
 ![demoqe128](https://user-images.githubusercontent.com/55710626/66013029-9c00bf00-e497-11e9-8d8e-32e57fdd5e3d.jpg)
 Figura N°1. Microcontrolador DEMOQE128.
