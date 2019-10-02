@@ -8,6 +8,10 @@ Figura N°1. Microcontrolador DEMOQE128.
 
         Para la parte del Firmware en la Adquisión de señales, se utilizará el microcontrolador DEMOQE128 y la programación a implementar será en lenguaje C, en entorno CodeWarrior con Processor Expert de Metrowerk. Versión 10.x. En la parte de Hardware de la Adquisión de datos se implementará una configuración circuital utilizando el integrado LM324N para los canales analógicos y el 74F04 para los canales Digitales. Para la alimentación del circuito se implementará una fuente regulada de 5Vols utilizando el transistor LM29OCT.
 
+![Entorno de visualización CodeWarrior](https://user-images.githubusercontent.com/55710626/66013581-c0f63180-e499-11e9-8538-847d4017574a.jpg)
+Figura N°2. Entorno de visualización CodeWarrior.
+
+
         Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
 
 
