@@ -23,6 +23,10 @@ Figura N°4. Entorno de visualización de Processing.
 ![Componentes de los canales de Adquisión](https://user-images.githubusercontent.com/55710626/66013867-dae44400-e49a-11e9-90ae-ed285499a99b.jpg)
 Tabla N°1. Componentes de los canales de Adquisión.
 
+![Componentes de la fuente regulada de 5vols](https://user-images.githubusercontent.com/55710626/66013972-17b03b00-e49b-11e9-9673-ae108a4f4b74.jpg)
+Tabla N°2. Componentes de la fuente regulada de 5vols.
+
+
 
 
 
