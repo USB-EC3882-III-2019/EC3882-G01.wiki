@@ -1,9 +1,7 @@
-                         Anteproyecto. Primera Parte. Osciloscopio Digital.
+                        # Anteproyecto. Primera Parte. Osciloscopio Digital. #
 ## Descripcion ## 
 ## Objetivos ##
 ## Diagrama de Bloques ##
-## Materiales ##
-## Avance Firmware ##
 
 La primera parte del proyecto consiste en la creacion de un osciloscopio digital.Dicho osciloscopio
 tendrá 4 canales: 2 analógicos y 2 digitales, y mediante la utilización del Lenguaje de Programación
@@ -32,6 +30,7 @@ Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mi
 
 Figura N°4. Entorno de visualización de Processing.
 
+## Materiales ##
 La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), se utilizarán los siguientes componentes.
 ![Componentes de los canales de Adquisión](https://user-images.githubusercontent.com/55710626/66013867-dae44400-e49a-11e9-90ae-ed285499a99b.jpg)
 
@@ -61,5 +60,6 @@ Figura N°8. Datasheets integrados LM324N y 74F04.
 
 Figura N°9. Esquemático circuital de la fuente regulada de 5vols.
 
+## Avance Firmware ##
 Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 en CodeWarrior se elaboro un código de prueba básico y sencillo. En este caso encender y apagar los leds que se encuentran en los pines PTCs.
  
