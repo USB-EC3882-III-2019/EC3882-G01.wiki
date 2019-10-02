@@ -1,4 +1,4 @@
-                                      Anteproyecto. Primera Parte. Osciloscopio Digital.
+                         Anteproyecto. Primera Parte. Osciloscopio Digital.
 
 
         La primera parte del proyecto consiste en la creación de un osciloscopio digital. 
@@ -24,13 +24,17 @@ Figura N°2. Entorno de visualización CodeWarrior.
 
 Figura N°3. Diagrama del Sistema de Adquisión de señales a implementar.
 
-        Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación de Java.
+        Por otro lado, una vez obtenidas las señales y procesadas por DEMOQE128, las mismas 
+deberán ser visualizadas en tiempo real a través de una interfaz grafica, la misma será elaborada
+ haciendo uso del programa Processing el cual se encuentra basado en el lenguaje de Programación
+ de Java.
 
 ![Entorno de visualización de Processing](https://user-images.githubusercontent.com/55710626/66013796-84770580-e49a-11e9-8d71-0c765d677b45.jpg)
 
 Figura N°4. Entorno de visualización de Processing.
 
-        La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), se utilizarán los siguientes componentes.
+        La Parte del Hardware para el canal de Adquisión (dos digitales y dos analógicos), 
+se utilizarán los siguientes componentes.
 ![Componentes de los canales de Adquisión](https://user-images.githubusercontent.com/55710626/66013867-dae44400-e49a-11e9-90ae-ed285499a99b.jpg)
 
 Tabla N°1. Componentes de los canales de Adquisión.
@@ -59,7 +63,9 @@ Figura N°8. Datasheets integrados LM324N y 74F04.
 
 Figura N°9. Esquemático circuital de la fuente regulada de 5vols.
 
-        Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 en CodeWarrior se elaboro un código de prueba básico y sencillo. En este caso encender y apagar los leds que se encuentran en los pines PTCs.
+        Para estudiar y aprender acerca del Firmware de la programación del DEMOQE128 
+en CodeWarrior se elaboro un código de prueba básico y sencillo. En este caso encender
+ y apagar los leds que se encuentran en los pines PTCs.
 
 /* ###################################################################
 **     Filename    : main.c
