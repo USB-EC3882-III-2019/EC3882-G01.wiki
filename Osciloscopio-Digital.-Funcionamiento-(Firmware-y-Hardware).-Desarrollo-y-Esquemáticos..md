@@ -8,24 +8,29 @@ El Osciloscopio a ser implementado debe contar de un circuito de Adquisión para
 El circuito de acondicionamiento consta de un regulador de 5vols (integrado LM294OCT), el cual puede ser alimentado hasta un voltaje máximo es de 26Vols según el Datasheet de su fabricante. Su complementación es necesaria para la alimentación de los integrados LM324N y 74F04 que se encargan de tomar las señales de los canales analógicos y digitales, respectivamente, los cuales se alimentan con un VCC de 5V. 
 
 A continuacion se muestra el esquematico del regulador LM294OCT.
+![Esquematico LM294OCT](https://user-images.githubusercontent.com/55710626/66724955-3d720400-edfa-11e9-859a-4c38be6777a7.jpg)
 A continuacion se anexa el diagrama circuital del regulador de 5Vols.
+https://user-images.githubusercontent.com/55710626/66724992-a6597c00-edfa-11e9-80e2-d7209bbf3f9d.jpg
+
 
 Se utilizó como voltaje de entrada una fuente de 7 VDC tanto para la simulación como para el montaje real. El archivo para la simulación en Multisim 14 del circuito regulador puede obtenerse aquí. 
 
 ### Canales Analogicos.
 Para la adquisición de las señales analógicas se utilizó el circuito integrado el LM324N, del cual se obtienen dos de sus entradas y dos de sus salidas para obtener ambos canales analógicos. La configuración de este circuito consta de una doble protección dado por el divisor de voltaje entre las resistencias de 200Ω, 22kΩ y 200Ω, y un diodo BZX55C en cada una de las dos salidas del LM324N empleadas. Con esto se busca garantizar que las señales que se obtengan estén entre 0 y 3V, siendo 3V el mayor voltaje que pueden recibir las entradas del DEMOQE128 de manera de no dañarlo debido a alguna carga mayor a la que pueda soportar. A continuacion se muestra el esquematico del integrado LM324N:
+![Esquematico LM324N](https://user-images.githubusercontent.com/55710626/66724970-6eeacf80-edfa-11e9-8204-b0c2cfbe2ba8.jpg)
+
 A continuacion se anexa el diagrama circuital de los canales de adquision analogicos:
+![canal analogico (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724912-90978700-edf9-11e9-927d-8ae25f9de4c6.jpg)
 
 ### Canales digitales.
 El integrado empleado para este segmento de adquisición consta del 74F04, el cual es una compuerta lógica. De dicho integrado se tomaron dos entradas y dos salidas. Al igual que el canal anterior se le colocó una doble protección a cada canal, dadas por el divisor de voltaje entre las resistencias 15kΩ, 22kΩ y la resistencia de 200Ω,y el diodo BZX55C para cada salida. El diodo se utiliza para garantizar que las señales que se obtenidas se encuentren entre los valores 0 y 3V, siendo 3V el mayor voltaje que pueden recibir las entradas del DEMOQE128 de manera de que sufra ningún daño debido a alguna carga mayor a la que pueda soportar. A continuacion se muestra el esquematico del integrado 74F04:
-A continuacion se anexa el diagrama circuital de los canales de adquisión analógicos:
-
-
-![canal analogico (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724912-90978700-edf9-11e9-927d-8ae25f9de4c6.jpg)
-![canal digital (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724927-d3595f00-edf9-11e9-8ad8-8c525848ae01.jpg)
 ![Esquematico 74F04](https://user-images.githubusercontent.com/55710626/66724943-026fd080-edfa-11e9-98b7-f33fcaa7d133.jpg)
-![Esquematico LM294OCT](https://user-images.githubusercontent.com/55710626/66724955-3d720400-edfa-11e9-859a-4c38be6777a7.jpg)
-![Esquematico LM324N](https://user-images.githubusercontent.com/55710626/66724970-6eeacf80-edfa-11e9-8204-b0c2cfbe2ba8.jpg)
+
+A continuacion se anexa el diagrama circuital de los canales de adquisión analógicos:
+![canal digital (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724927-d3595f00-edf9-11e9-8ad8-8c525848ae01.jpg)
+
+
+
 
 
 
