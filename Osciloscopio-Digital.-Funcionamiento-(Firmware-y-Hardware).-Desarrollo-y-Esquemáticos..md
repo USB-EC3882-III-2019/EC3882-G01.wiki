@@ -5,10 +5,7 @@ El Osciloscopio a ser implementado debe contar de un circuito de Adquisión para
 
 ### Circuito regulador de 5Vols.
 
-El circuito de acondicionamiento consta de un regulador de 5vols (integrado LM294OCT), el cual puede ser alimentado hasta un voltaje máximo es de 26Vols según el Datasheet de su fabricante. Su complementación es necesaria para la alimentación de los integrados LM324N y 74F04 que se encargan de tomar las señales de los canales analógicos y digitales, respectivamente, los cuales se alimentan con un VCC de 5V. 
-
-A continuacion se muestra el esquematico del regulador LM294OCT.
-
+El circuito de acondicionamiento consta de un regulador de 5vols (integrado LM294OCT), el cual puede ser alimentado hasta un voltaje máximo es de 26Vols según el Datasheet de su fabricante. Su complementación es necesaria para la alimentación de los integrados LM324N y 74F04 que se encargan de tomar las señales de los canales analógicos y digitales, respectivamente, los cuales se alimentan con un VCC de 5V. A continuacion se muestra el esquematico del regulador LM294OCT.
 ![Esquematico LM294OCT](https://user-images.githubusercontent.com/55710626/66724955-3d720400-edfa-11e9-859a-4c38be6777a7.jpg)
 
 A continuacion se anexa el diagrama circuital del regulador de 5Vols.
