@@ -12,7 +12,7 @@ A continuacion se muestra el esquematico del regulador LM294OCT.
 ![Esquematico LM294OCT](https://user-images.githubusercontent.com/55710626/66724955-3d720400-edfa-11e9-859a-4c38be6777a7.jpg)
 
 A continuacion se anexa el diagrama circuital del regulador de 5Vols.
-https://user-images.githubusercontent.com/55710626/66724992-a6597c00-edfa-11e9-80e2-d7209bbf3f9d.jpg
+![](https://user-images.githubusercontent.com/55710626/66724992-a6597c00-edfa-11e9-80e2-d7209bbf3f9d.jpg)
 
 
 Se utilizó como voltaje de entrada una fuente de 7 VDC tanto para la simulación como para el montaje real. El archivo para la simulación en Multisim 14 del circuito regulador puede obtenerse aquí. 
