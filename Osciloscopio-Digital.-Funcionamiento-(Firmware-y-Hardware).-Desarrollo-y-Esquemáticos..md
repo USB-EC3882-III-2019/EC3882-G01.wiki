@@ -22,6 +22,8 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 
 ![canal analogico (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724912-90978700-edf9-11e9-927d-8ae25f9de4c6.jpg)
+![canal digital (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724927-d3595f00-edf9-11e9-8ad8-8c525848ae01.jpg)
+
 
 
 
