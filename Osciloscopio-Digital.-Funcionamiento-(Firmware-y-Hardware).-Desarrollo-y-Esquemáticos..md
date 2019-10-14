@@ -21,6 +21,9 @@ El integrado empleado para este segmento de adquisición consta del 74F04, el cu
 A continuacion se anexa el diagrama circuital de los canales de adquisión analógicos:
 
 
+![canal analogico (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724912-90978700-edf9-11e9-927d-8ae25f9de4c6.jpg)
+
+
 
 
 
