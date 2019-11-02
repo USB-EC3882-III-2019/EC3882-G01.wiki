@@ -33,6 +33,7 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 ![canal digital (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724927-d3595f00-edf9-11e9-8ad8-8c525848ae01.jpg)
 
 # Resultados Experimentales
+https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/DOCS/IMAGENES.%20RESULTADOS%20EXPERIMENTALES/Prueba%20osciloscopio%20processing%2030kHz.jpg
 
 
 
