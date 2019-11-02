@@ -52,5 +52,6 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 ![prueba osciloscopio processing digital 500Hz](https://user-images.githubusercontent.com/55710626/68076198-e2438980-fd87-11e9-93ff-c38f33f50805.jpg)
 ![prueba osciloscopio real 10Hz](https://user-images.githubusercontent.com/55710626/68076218-33537d80-fd88-11e9-9d40-2e1cb9beeb87.jpg)
 ![prueba osciloscopio real 10kHz](https://user-images.githubusercontent.com/55710626/68076283-1a979780-fd89-11e9-9290-26a850f0c566.jpg)
+![prueba osciloscopio real 30kHz](https://user-images.githubusercontent.com/55710626/68076327-867a0000-fd89-11e9-8fa8-f1ef9cef65de.jpg)
 
  
