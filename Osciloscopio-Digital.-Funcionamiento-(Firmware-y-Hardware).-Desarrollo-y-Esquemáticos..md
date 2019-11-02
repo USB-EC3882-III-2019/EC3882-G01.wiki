@@ -42,4 +42,5 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 
 
+
  
