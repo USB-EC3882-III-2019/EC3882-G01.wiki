@@ -115,22 +115,25 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 
 ### Digitales
-* 
-![prueba osciloscopio processing digital 35Hz (1)](https://user-images.githubusercontent.com/55710626/68076125-2f732b80-fd87-11e9-919b-a62189b9775b.jpg)
-![prueba osciloscopio processing digital 35Hz (2)](https://user-images.githubusercontent.com/55710626/68076142-53cf0800-fd87-11e9-899c-ea87bd550947.jpg)
-![prueba osciloscopio processing digital 60Hz](https://user-images.githubusercontent.com/55710626/68076162-8416a680-fd87-11e9-9c3e-ea621f7c9bc7.jpg)
-![prueba osciloscopio processing digital 400Hz](https://user-images.githubusercontent.com/55710626/68076176-b32d1800-fd87-11e9-8639-6fc3b2425aa7.jpg)
-![prueba osciloscopio processing digital 500Hz](https://user-images.githubusercontent.com/55710626/68076198-e2438980-fd87-11e9-93ff-c38f33f50805.jpg)
 
-
-
-
-
-
-
+*Para 35Hz
 
 ![prueba osciloscopio real digital 35Hz](https://user-images.githubusercontent.com/55710626/68076422-91816000-fd8a-11e9-8ee4-eaa238b52ffc.jpg)
-![prueba osciloscopio real digital 60 Hz (1)](https://user-images.githubusercontent.com/55710626/68076446-cee5ed80-fd8a-11e9-8118-4fa5e64b868a.jpg)
-![prueba osciloscopio real digital 60Hz](https://user-images.githubusercontent.com/55710626/68076452-fc329b80-fd8a-11e9-957a-fe3dcd9ef467.jpg)
+![prueba osciloscopio processing digital 35Hz (1)](https://user-images.githubusercontent.com/55710626/68076125-2f732b80-fd87-11e9-919b-a62189b9775b.jpg)
+![prueba osciloscopio processing digital 35Hz (2)](https://user-images.githubusercontent.com/55710626/68076142-53cf0800-fd87-11e9-899c-ea87bd550947.jpg)
 
+* Para 60Hz
+
+![prueba osciloscopio real digital 60Hz](https://user-images.githubusercontent.com/55710626/68076452-fc329b80-fd8a-11e9-957a-fe3dcd9ef467.jpg)
+![prueba osciloscopio real digital 60 Hz (1)](https://user-images.githubusercontent.com/55710626/68076446-cee5ed80-fd8a-11e9-8118-4fa5e64b868a.jpg)
+![prueba osciloscopio processing digital 60Hz](https://user-images.githubusercontent.com/55710626/68076162-8416a680-fd87-11e9-9c3e-ea621f7c9bc7.jpg)
+
+
+*Para 400Hz
+
+![prueba osciloscopio processing digital 400Hz](https://user-images.githubusercontent.com/55710626/68076176-b32d1800-fd87-11e9-8639-6fc3b2425aa7.jpg)
+
+*Para 500Hz
+
+![prueba osciloscopio processing digital 500Hz](https://user-images.githubusercontent.com/55710626/68076198-e2438980-fd87-11e9-93ff-c38f33f50805.jpg)
  
