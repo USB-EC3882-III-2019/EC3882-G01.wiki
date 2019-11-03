@@ -1,5 +1,6 @@
 # Osciloscopio Digital #
 ***
+
 ## Descripción ##
 *** 
 La primera parte del proyecto consiste en la creación de un osciloscopio digital empleando un sistema de Adquisición de señales analógicas la cual será procesada por el microcontrolador DEMOQE128 y mediante la utilización del Lenguaje de Programación de Processing se elaborará la interfaz gráfica para la visualización de las señales en tiempo real. 
@@ -14,7 +15,15 @@ Figura N°1. Microcontrolador DEMOQE128.
 
 ## Marco Teórico ##
 ***
-* 
+### Osciloscopio
+Es un dispositivo de medición electrónico para la representación gráfica de señales eléctricas que pueden variar en el tiempo. El cual presenta los valores de las señales eléctricas en forma de coordenadas en una pantalla, en la que normalmente el eje X (horizontal) representa tiempos y el eje Y (vertical) representa los niveles tensiones. La imagen así obtenida se denomina oscilograma. Los osciloscopios, clasificados según su funcionamiento interno, pueden ser tanto analógicos como digitales, siendo el resultado mostrado idéntico en cualquiera de los dos casos. Los osciloscopios comprueban y muestran las señales de tensión como formas de onda y como representaciones visuales de la variación de tensión en función del tiempo.
+
+### Tarjeta de desarrollo DEMOQE
+El DEMOQE128 es un sistema de desarrollo diseñado para la demostración, evaluación y depuración de Microcontroladores Freescale. Los circuitos integrados Multilink de P&E en los DEMOQE128 le permiten a su procesador ser depurado y programado vía USB desde la PC. Además puede ser alimentada con corriente mediante el cable USB. Además, la tarjeta contiene un analizador lógico y un puerto serial virtual mediante USB para ayudar a un desarrollo rápido. El DEMOQE128 incluye circuitería integrada Multilink, por lo tanto no se necesita ninguna herramienta BDM externa para depurar y programar el DEMO. Sólo se necesita conectar el DEMO a la PC para comenzar a desarrollar código para él. El DEMOQE128 viene con una edición especial de CodeWarrior Studio de "Freescale" para poder programar efectivamente en la tarjeta. Este programa será el usado en la Universidad Simón Bolívar para implementar códigos en la tarjeta de desarrollo. "CodeWarrior" ofrece capacidades de depuramiento y tecnología de programación basada en las mismas de "P&E", para los lenguajes "C", "C++" y "Ensamblador". Puede iniciarse un proyecto existente (con formato de archivo ".mpc") o crearse desde cero.
+
+### Freescale Codewarrior
+
+### Processing
 
 
 ## Funcionamiento ##
@@ -34,7 +43,7 @@ A continuacion se anexa el diagrama circuital del regulador de 5Vols.
 
 Se utilizó como voltaje de entrada una fuente de 7 VDC tanto para la simulación como para el montaje real. El archivo para la simulación en Multisim 14 del circuito regulador puede obtenerse aquí. 
 
-### Canales Analogicos.
+### Canales Analógicos.
 Para la adquisición de las señales analógicas se utilizó el circuito integrado el LM324N, del cual se obtienen dos de sus entradas y dos de sus salidas para obtener ambos canales analógicos. La configuración de este circuito consta de una doble protección dado por el divisor de voltaje entre las resistencias de 200Ω, 22kΩ y 200Ω, y un diodo BZX55C en cada una de las dos salidas del LM324N empleadas. Con esto se busca garantizar que las señales que se obtengan estén entre 0 y 3V, siendo 3V el mayor voltaje que pueden recibir las entradas del DEMOQE128 de manera de no dañarlo debido a alguna carga mayor a la que pueda soportar. A continuacion se muestra el esquematico del integrado LM324N:
 
 ![Esquematico LM324N](https://user-images.githubusercontent.com/55710626/66724970-6eeacf80-edfa-11e9-8204-b0c2cfbe2ba8.jpg)
