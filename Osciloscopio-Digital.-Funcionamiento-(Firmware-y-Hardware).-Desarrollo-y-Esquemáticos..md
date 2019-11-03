@@ -1,5 +1,5 @@
 # Osciloscopio Digital #
-***
+**
 
 ## Descripción ##
 *** 
