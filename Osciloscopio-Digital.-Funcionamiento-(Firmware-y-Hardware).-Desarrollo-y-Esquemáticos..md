@@ -39,11 +39,13 @@ El Osciloscopio a ser implementado debe contar de un circuito de Adquisión para
 El circuito de acondicionamiento consta de un regulador de 5vols (integrado LM294OCT), el cual puede ser alimentado hasta un voltaje máximo es de 26Vols según el Datasheet de su fabricante. Su complementación es necesaria para la alimentación de los integrados LM324N y 74F04 que se encargan de tomar las señales de los canales analógicos y digitales, respectivamente, los cuales se alimentan con un VCC de 5V. A continuacion se muestra el esquematico del regulador LM294OCT.
 ![Esquematico LM294OCT](https://user-images.githubusercontent.com/55710626/66724955-3d720400-edfa-11e9-859a-4c38be6777a7.jpg)
 
+
 A continuacion se anexa el diagrama circuital del regulador de 5Vols.
 ![](https://user-images.githubusercontent.com/55710626/66724992-a6597c00-edfa-11e9-80e2-d7209bbf3f9d.jpg)
 
 
 Se utilizó como voltaje de entrada una fuente de 7 VDC tanto para la simulación como para el montaje real. El archivo para la simulación en Multisim 14 del circuito regulador puede obtenerse aquí. 
+![prueba alimentacion regulada](https://user-images.githubusercontent.com/55710626/68093712-e8f8fc00-fe6e-11e9-9907-c56246858786.jpg)
 
 ### Canales Analógicos.
 Para la adquisición de las señales analógicas se utilizó el circuito integrado el LM324N, del cual se obtienen dos de sus entradas y dos de sus salidas para obtener ambos canales analógicos. La configuración de este circuito consta de una doble protección dado por el divisor de voltaje entre las resistencias de 200Ω, 22kΩ y 200Ω, y un diodo BZX55C en cada una de las dos salidas del LM324N empleadas. Con esto se busca garantizar que las señales que se obtengan estén entre 0 y 3V, siendo 3V el mayor voltaje que pueden recibir las entradas del DEMOQE128 de manera de no dañarlo debido a alguna carga mayor a la que pueda soportar. A continuacion se muestra el esquematico del integrado LM324N:
