@@ -70,42 +70,50 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 ***
 ### Digitales
 * Para 10Hz
+
 ![prueba osciloscopio real 10Hz](https://user-images.githubusercontent.com/55710626/68076218-33537d80-fd88-11e9-9d40-2e1cb9beeb87.jpg)
 ![prueba osciloscopio processing 10Hz](https://user-images.githubusercontent.com/55710626/68075945-179aa800-fd85-11e9-96b6-712521e9f0e3.jpg)
 
 * Para 50Hz
+
 ![prueba osciloscopio real 50Hz](https://user-images.githubusercontent.com/55710626/68076342-b88b6200-fd89-11e9-8ea4-5c3381790e7e.jpg)
 ![prueba osciloscopio processing 50Hz](https://user-images.githubusercontent.com/55710626/68075989-968fe080-fd85-11e9-992b-86a6595984e8.jpg)
 
 * Para 100Hz
+
 ![prueba osciloscopio real 100Hz](https://user-images.githubusercontent.com/55710626/68076354-e96b9700-fd89-11e9-8641-82f638129345.jpg)
 ![prueba osciloscopio processing 100Hz](https://user-images.githubusercontent.com/55710626/68076000-c6d77f00-fd85-11e9-8d32-d13dc6650322.jpg)
 
 *Para 200Hz
+
 ![prueba osciloscopio real 200Hz](https://user-images.githubusercontent.com/55710626/68076366-115afa80-fd8a-11e9-8645-cc085ef86360.jpg)
 ![prueba osciloscopio processing 200Hz](https://user-images.githubusercontent.com/55710626/68076016-f25a6980-fd85-11e9-9932-067cf44de47d.jpg)
 
 * Para 500Hz
+
 ![prueba osciloscopio real 500Hz](https://user-images.githubusercontent.com/55710626/68076384-3c454e80-fd8a-11e9-8060-823e9b0db7c1.jpg)
 ![prueba osciloscopio processing 500Hz](https://user-images.githubusercontent.com/55710626/68076057-7c0a3700-fd86-11e9-925b-e61f0fcd0307.jpg)
 ![prueba osciloscopio processing 500Hz (1)](https://user-images.githubusercontent.com/55710626/68076043-567d2d80-fd86-11e9-8101-5740eb4a9451.jpg)
 
 *Para 1000Hz
+
 ![prueba osciloscopio processing 1000Hz (1)](https://user-images.githubusercontent.com/55710626/68076071-9cd28c80-fd86-11e9-8932-e3367e846195.jpg)
 ![prueba osciloscopio processing 1000Hz (2)](https://user-images.githubusercontent.com/55710626/68076079-ba075b00-fd86-11e9-8782-8c8e31451d51.jpg)
 ![prueba osciloscopio processing 1000Hz (3)](https://user-images.githubusercontent.com/55710626/68076090-e4591880-fd86-11e9-8364-63f97a6db8b6.jpg)
 ![prueba osciloscopio processing 1000Hz (4)](https://user-images.githubusercontent.com/55710626/68076103-05216e00-fd87-11e9-8a03-2a1c03e6af9c.jpg)
 
 *Para 10kHz
+
 ![prueba osciloscopio real 10kHz](https://user-images.githubusercontent.com/55710626/68076283-1a979780-fd89-11e9-9290-26a850f0c566.jpg)
 ![prueba osciloscopio processing 10kHz](https://user-images.githubusercontent.com/55710626/68075962-487add00-fd85-11e9-8e30-3876da45d488.jpg)
 
 *Para 30kHz
+
 ![prueba osciloscopio real 30kHz](https://user-images.githubusercontent.com/55710626/68076327-867a0000-fd89-11e9-8fa8-f1ef9cef65de.jpg)
 ![Prueba osciloscopio processing 30kHz](https://user-images.githubusercontent.com/55710626/68075982-6f391380-fd85-11e9-9653-619cb53a6aa9.jpg)
 
 
-
+### Digitales
 ![prueba osciloscopio processing digital 35Hz (1)](https://user-images.githubusercontent.com/55710626/68076125-2f732b80-fd87-11e9-919b-a62189b9775b.jpg)
 ![prueba osciloscopio processing digital 35Hz (2)](https://user-images.githubusercontent.com/55710626/68076142-53cf0800-fd87-11e9-899c-ea87bd550947.jpg)
 ![prueba osciloscopio processing digital 60Hz](https://user-images.githubusercontent.com/55710626/68076162-8416a680-fd87-11e9-9c3e-ea621f7c9bc7.jpg)
