@@ -65,6 +65,8 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 ![canal digital (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724927-d3595f00-edf9-11e9-8ad8-8c525848ae01.jpg)
 
+![circuito de protecciones (digital)](https://user-images.githubusercontent.com/55710626/68094002-4478b900-fe72-11e9-965a-399577b2392b.jpg)
+
 ## Empaquetado ##
 ***
 
