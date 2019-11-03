@@ -97,6 +97,7 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 *Para 1000Hz
 
+![prueba osciloscopio real 1000Hz](https://user-images.githubusercontent.com/55710626/68076408-6e56b080-fd8a-11e9-8ea0-6aaecfe69f10.jpg)
 ![prueba osciloscopio processing 1000Hz (1)](https://user-images.githubusercontent.com/55710626/68076071-9cd28c80-fd86-11e9-8932-e3367e846195.jpg)
 ![prueba osciloscopio processing 1000Hz (2)](https://user-images.githubusercontent.com/55710626/68076079-ba075b00-fd86-11e9-8782-8c8e31451d51.jpg)
 ![prueba osciloscopio processing 1000Hz (3)](https://user-images.githubusercontent.com/55710626/68076090-e4591880-fd86-11e9-8364-63f97a6db8b6.jpg)
@@ -114,6 +115,7 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 
 ### Digitales
+* 
 ![prueba osciloscopio processing digital 35Hz (1)](https://user-images.githubusercontent.com/55710626/68076125-2f732b80-fd87-11e9-919b-a62189b9775b.jpg)
 ![prueba osciloscopio processing digital 35Hz (2)](https://user-images.githubusercontent.com/55710626/68076142-53cf0800-fd87-11e9-899c-ea87bd550947.jpg)
 ![prueba osciloscopio processing digital 60Hz](https://user-images.githubusercontent.com/55710626/68076162-8416a680-fd87-11e9-9c3e-ea621f7c9bc7.jpg)
@@ -126,7 +128,7 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 
 
 
-![prueba osciloscopio real 1000Hz](https://user-images.githubusercontent.com/55710626/68076408-6e56b080-fd8a-11e9-8ea0-6aaecfe69f10.jpg)
+
 ![prueba osciloscopio real digital 35Hz](https://user-images.githubusercontent.com/55710626/68076422-91816000-fd8a-11e9-8ee4-eaa238b52ffc.jpg)
 ![prueba osciloscopio real digital 60 Hz (1)](https://user-images.githubusercontent.com/55710626/68076446-cee5ed80-fd8a-11e9-8118-4fa5e64b868a.jpg)
 ![prueba osciloscopio real digital 60Hz](https://user-images.githubusercontent.com/55710626/68076452-fc329b80-fd8a-11e9-957a-fe3dcd9ef467.jpg)
