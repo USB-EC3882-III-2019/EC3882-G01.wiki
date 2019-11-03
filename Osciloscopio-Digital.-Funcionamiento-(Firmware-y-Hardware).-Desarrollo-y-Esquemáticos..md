@@ -56,6 +56,8 @@ A continuacion se anexa el diagrama circuital de los canales de adquision analog
 
 ![canal analogico (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724912-90978700-edf9-11e9-927d-8ae25f9de4c6.jpg)
 
+![circuito de protecciones (analogica)](https://user-images.githubusercontent.com/55710626/68094025-8efa3580-fe72-11e9-9507-31a6ccb8fd01.jpg)
+
 ### Canales digitales.
 El integrado empleado para este segmento de adquisición consta del 74F04, el cual es una compuerta lógica. De dicho integrado se tomaron dos entradas y dos salidas. Al igual que el canal anterior se le colocó una doble protección a cada canal, dadas por el divisor de voltaje entre las resistencias 15kΩ, 22kΩ y la resistencia de 200Ω,y el diodo BZX55C para cada salida. El diodo se utiliza para garantizar que las señales que se obtenidas se encuentren entre los valores 0 y 3V, siendo 3V el mayor voltaje que pueden recibir las entradas del DEMOQE128 de manera de que sufra ningún daño debido a alguna carga mayor a la que pueda soportar. A continuacion se muestra el esquematico del integrado 74F04:
 
