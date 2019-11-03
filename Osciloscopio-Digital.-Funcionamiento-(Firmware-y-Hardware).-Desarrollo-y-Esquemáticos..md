@@ -1,5 +1,5 @@
 # Osciloscopio Digital #
-**
+***
 
 ## Descripción ##
 *** 
@@ -22,8 +22,10 @@ Es un dispositivo de medición electrónico para la representación gráfica de 
 El DEMOQE128 es un sistema de desarrollo diseñado para la demostración, evaluación y depuración de Microcontroladores Freescale. Los circuitos integrados Multilink de P&E en los DEMOQE128 le permiten a su procesador ser depurado y programado vía USB desde la PC. Además puede ser alimentada con corriente mediante el cable USB. Además, la tarjeta contiene un analizador lógico y un puerto serial virtual mediante USB para ayudar a un desarrollo rápido. El DEMOQE128 incluye circuitería integrada Multilink, por lo tanto no se necesita ninguna herramienta BDM externa para depurar y programar el DEMO. Sólo se necesita conectar el DEMO a la PC para comenzar a desarrollar código para él. El DEMOQE128 viene con una edición especial de CodeWarrior Studio de "Freescale" para poder programar efectivamente en la tarjeta. Este programa será el usado en la Universidad Simón Bolívar para implementar códigos en la tarjeta de desarrollo. "CodeWarrior" ofrece capacidades de depuramiento y tecnología de programación basada en las mismas de "P&E", para los lenguajes "C", "C++" y "Ensamblador". Puede iniciarse un proyecto existente (con formato de archivo ".mpc") o crearse desde cero.
 
 ### Freescale Codewarrior
+CodeWarrior es una herramienta basada en un entorno IDE (Integrated Development Environment). CodeWarrior integra edición de archivos, compilación optimizada, simulación de código, depuración y programación de diferentes dispositivos tales como el MPU, MCU, DSP, entre otros. Este programa trae la versatilidad de programar en lenguaje ensamblador, C, C++, e incluso permite combinaciones de código en los tres tipos mencionados.
 
 ### Processing
+Es un lenguaje de programación y entorno de desarrollo integrado de código abierto basado en Java, de fácil utilización, y que sirve como medio para la enseñanza y producción de proyectos multimedia e interactivos de diseño digital. Al estar basado en Java hereda toda su funcionalidad, convirtiéndose en una herramienta fabulosa a la hora de encarar proyectos complejos y proyectos semi completos. Processing también permite a los usuarios crear sus propias clases de PApplet en la ventana. Esto permite que los tipos de datos complejos puedan incluir cualquier número de argumentos y evita las limitaciones al uso de tipos de datos estándar como int (entero), char (caracteres), float (número real) o color (RGB, hexadecimal ARGB). Al programar en Processing, todas las clases adicionales definidas serán tratadas como clases internas cuando el código se traduce en puro Java antes de compilar. Esto significa que el uso de variables estáticas y métodos de las clases está prohibido a menos que se indique específicamente a Processing qué quiere el código en modo puro Java.
 
 
 ## Funcionamiento ##
@@ -61,7 +63,8 @@ A continuacion se anexa el diagrama circuital de los canales de adquisión anal�
 
 ![canal digital (diagrama circuital)](https://user-images.githubusercontent.com/55710626/66724927-d3595f00-edf9-11e9-8ad8-8c525848ae01.jpg)
 
-# Empaquetado
+# Empaquetado #
+***
 
 # Resultados Experimentales
 ![prueba osciloscopio processing 10Hz](https://user-images.githubusercontent.com/55710626/68075945-179aa800-fd85-11e9-96b6-712521e9f0e3.jpg)
