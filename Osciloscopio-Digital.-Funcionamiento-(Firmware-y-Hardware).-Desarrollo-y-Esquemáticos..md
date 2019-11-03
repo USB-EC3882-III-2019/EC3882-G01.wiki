@@ -1,10 +1,25 @@
-# Marco Teórico
+# Osciloscopio Digital #
 ***
+## Descripción ##
+*** 
+La primera parte del proyecto consiste en la creación de un osciloscopio digital empleando un sistema de Adquisición de señales analógicas la cual será procesada por el microcontrolador DEMOQE128 y mediante la utilización del Lenguaje de Programación de Processing se elaborará la interfaz gráfica para la visualización de las señales en tiempo real. 
+![demoqe128](https://user-images.githubusercontent.com/55710626/66013029-9c00bf00-e497-11e9-8d8e-32e57fdd5e3d.jpg)
+Figura N°1. Microcontrolador DEMOQE128.
+
+## Objetivos ##
+* Diseñar, simular y montar un sistema de adquisión y procesamiento de señales señales analogicas. 
+* Implementar el microcontrolador DEMOQE128 y el entorno de programación de CodeWarrior para la adquision de la señal digital
+* Acondicionamiento de un protocolo de comunicación que vincule el microcontrolador y la computadora.
+* Elaborar y diseñar una interfaz gráfica que permita visualizar las señales en tiempo real que provienen del microcontrolador.
+
+## Marco Teórico ##
+***
+* 
 
 
-# Funcionamiento 
+## Funcionamiento ##
 ***
-## Etapa de Adquisión
+### Etapa de Adquisión
 
 El Osciloscopio a ser implementado debe contar de un circuito de Adquisión para la lectura de las señales a ser estudiadas. Dicha etapa consta de cuatro canales (dos analógicos y dos digitales) los cuales cada uno tiene las protecciones adecuadas de manera de asegurar de que la señal que va a ser recibida por el DEMOQE128 para ser procesada, esté entre 0 V y 3 V y con ello garantizar la protección del equipo y que no vaya a modificar ningún valor de voltaje.
 
