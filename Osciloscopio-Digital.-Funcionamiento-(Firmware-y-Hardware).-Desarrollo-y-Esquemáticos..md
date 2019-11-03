@@ -66,7 +66,10 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 ## Empaquetado ##
 ***
 
-## Resultados Experimentales##
+## Processing ##
+***
+
+## Resultados Experimentales ##
 ***
 ### Digitales
 * Para 10Hz
