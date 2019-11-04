@@ -69,8 +69,29 @@ A continuacion se anexa el diagrama circuital de los canales de adquisión anal�
 
 ![circuito de protecciones (digital)](https://user-images.githubusercontent.com/55710626/68094002-4478b900-fe72-11e9-965a-399577b2392b.jpg)
 
-## Empaquetado ##
+## Protocolo de Comunicación (Empaquetado) ##
 ***
+El Osciloscopio Digital a ser diseñado, debera recibir señales analógicas y digitales proveniente de un generación de funciones. Dichas señales deberan ser pasadas a traves del circuito de protecciones (etapa de acondicionamiento, conversion de nivel y proteccion de voltaje). Una vez pasadas por la etapa anterior serán procesadas por el DEMOQE, especificamente por la ADC del mismo, y serán enviadas por el puerto serial hacia la PC. Dicho protocolo de comunicación o empaquetado se emplea debido a que el microcontrolador envía paquetes de datos de un tamaño de 1 bytes u 8 bits, pero los datos de las señales obtenidas deben tener un tamaño por canal de 12 bits. Como requesito del proyecto, se utilizó un empaquetado o entramado de 5 bytes los cuales contendrálas data provenientes de los dos canales analogicos y dos digitales respectivamente. 
+
+B[0]            B[1]            B[2]            B[3]           B[4]
+00000000        00000000        00000000        00000000       00000000
+
+El protocolo a implementar se muestra a continuación:
+B[0]            B[1]            B[2]            B[3]           B[4]
+11111111        000DXXXX        XXXXXXXX        000EYYYY       YYYYYYYY
+
+Donde, D es la data digital 1, E es la data digital 2, X es el canal 1 e Y es el canal 2.
+Se visualiza que en el byte B[1] se encontraran los bits (11-8) y en el B[2] estaran los 8 bits restantes (menos significativos), ambos del primer canal. De igual forma ocurre para los bytes B[3] y B[4] que contendrán la data del segundo canal.
+
+Para empaquetar se ejecutarán las siguientes instrucciones:
+Byte B[0]
+Como sólo se desea mostrar únicamente los '1', 0xff ó 255(0b11111111). Se deberá realizar una operación OR entre el byte B[0] y el bit 0b11111111. Tenemos:
+B[0]|=0b11111111, siendo equivalente a B[0]= B[0]|0b11111111
+
+Byte B[1]
+
+
+
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/main.c
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1/Events.c
 
