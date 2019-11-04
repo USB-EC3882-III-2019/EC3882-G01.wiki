@@ -187,7 +187,9 @@ https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1
 
 ![prueba osciloscopio processing digital 500Hz](https://user-images.githubusercontent.com/55710626/68076198-e2438980-fd87-11e9-93ff-c38f33f50805.jpg)
  
-Conclusiones:
+## Conclusiones
+***
+
 Se observa que para señales de baja frecuencia, se muestra en el osciloscopio elaborado en processing una gran similaridad de la señal practicamente la misma, pero ahora al incrementar la frecuencia se visualiza que a partir de 500Hz comienza a ocurrir distoción de la misma. Esto ocurre debido a que para menor frecuencia se pueden tomar mayores valores de muestras para la graficación de la señal, entonces al incrementar la frecuencia se toman menos muestras y por ende no existe una gran precisión para la graficación de la señaL. En el caso del canal analógico (onda sinusoidal) a 1000Hz se visualiza una envolvente, la cual ocurre por el mismo efecto descrito anteriormente. Cabe destacar que para altas frecuencia (a partir de 1000Hz) se pueden observar envolventes, pero también para ciertas frecuencia se puede visualizar señales sinusoidales sin envolventes, un ejemplo de ello es para la frecuencia de 10kHz la cual se muestra una sinusoidal sin envolvente de baja frecuencia. Lo anterior se traduce en que un señal de alta frecuencia se puede visualizar como una señal de baja frecuencia. Seguidamente para 30kHz se visualiza nuevamente la envolvente, la cual ocurre por todos los efectos mostrados anteriormente.
 
 En el caso de los canales digitales, al aumentar la frecuencias, las señales cuadradas se visualizan como especies de rombos, esto ocurre porque el número de muestras obtenidas no es suficiente haciendo que la señal no sea lo suficientemente precisa ocasionando que se visualicen como un rombo.
