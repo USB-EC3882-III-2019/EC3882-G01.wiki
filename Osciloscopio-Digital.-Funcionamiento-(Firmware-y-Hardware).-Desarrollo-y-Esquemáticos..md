@@ -1,5 +1,6 @@
 # Osciloscopio Digital #
 ***
+firmware/proyecto1/main.c
 
 ## Descripción ##
 *** 
