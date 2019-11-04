@@ -88,8 +88,19 @@ B[0]|=0b11111111, siendo equivalente a B[0]= B[0]|0b11111111
 
 Byte B[1]
 
+En este caso observamos que la forma es la siguiente 000DXXXX, siendo D la data digital y los equis X los últimos 4 bits de la medición del canal 1. Además, el carácter Valor[1], contiene los datos del canal 1, por lo que se debe realizar una operación OR para poder agregarlos a B[1]. Luego, tenemos:
 
+B[1]=Valor[1]
 
+Ahora se debe agregarle el digital D, ya que dicho valor como es digital, se encontrará entre '0' y '1', en este caso se utilizará un condicional. Si el digital D posee un valor igual a la unidad, entonces se realizará un OR con el B[1] y con un byte que tenga un 1 en el bit 5 (es decir, 0b00010000), de dicha manera se agregará el valor '1' al valor del B[1] ubicada en la 5ta posición. En caso que haya sido un '0' no se realiza ninguna operación. De dicha manera se obtendrá el B[1].
+
+Byte B[2]
+
+En este caso, el valor[0] contiene la información que se desea colocar así que se realizará directamente un OR con B[2].
+B[2]|=Valor[0].
+Para los bytes B[3] y B[4] se realizarán las mismas operaciones, utilizando el Valor2.
+
+A continuación se muestra la codificación utilizada para el empaquetado en codewarrior. 
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/main.c
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1/Events.c
 
