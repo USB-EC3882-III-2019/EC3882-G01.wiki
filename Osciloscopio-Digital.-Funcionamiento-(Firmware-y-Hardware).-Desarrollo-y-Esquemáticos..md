@@ -74,10 +74,13 @@ A continuacion se anexa el diagrama circuital de los canales de adquisión anal�
 El Osciloscopio Digital a ser diseñado, debera recibir señales analógicas y digitales proveniente de un generación de funciones. Dichas señales deberan ser pasadas a traves del circuito de protecciones (etapa de acondicionamiento, conversion de nivel y proteccion de voltaje). Una vez pasadas por la etapa anterior serán procesadas por el DEMOQE, especificamente por la ADC del mismo, y serán enviadas por el puerto serial hacia la PC. Dicho protocolo de comunicación o empaquetado se emplea debido a que el microcontrolador envía paquetes de datos de un tamaño de 1 bytes u 8 bits, pero los datos de las señales obtenidas deben tener un tamaño por canal de 12 bits. Como requesito del proyecto, se utilizó un empaquetado o entramado de 5 bytes los cuales contendrálas data provenientes de los dos canales analogicos y dos digitales respectivamente. 
 
 B[0]            B[1]            B[2]            B[3]           B[4]
+
 00000000        00000000        00000000        00000000       00000000
 
 El protocolo a implementar se muestra a continuación:
+
 B[0]            B[1]            B[2]            B[3]           B[4]
+
 11111111        000DXXXX        XXXXXXXX        000EYYYY       YYYYYYYY
 
 Donde, D es la data digital 1, E es la data digital 2, X es el canal 1 e Y es el canal 2.
