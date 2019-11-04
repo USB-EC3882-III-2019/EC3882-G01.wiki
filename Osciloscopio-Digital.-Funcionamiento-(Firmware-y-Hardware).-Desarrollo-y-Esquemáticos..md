@@ -97,7 +97,9 @@ Ahora se debe agregarle el digital D, ya que dicho valor como es digital, se enc
 Byte B[2]
 
 En este caso, el valor[0] contiene la información que se desea colocar así que se realizará directamente un OR con B[2].
+
 B[2]|=Valor[0].
+
 Para los bytes B[3] y B[4] se realizarán las mismas operaciones, utilizando el Valor2.
 
 A continuación se muestra la codificación utilizada para el empaquetado en codewarrior. 
@@ -106,6 +108,8 @@ https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1
 
 ## Interfaz Grafica (Processing) ##
 ***
+Para el diseño y la elaboración de la interfaz gráfica, se utilizó la herramienta de processing. La interfaz elaborada cuenta con 4 botones redondeados (2 canales analógicos y 2 digitales) y 4 botones en forma de elipse (voltios por división de los 2 canales analógicos y los 2 digitales). Además cuenta con un botón circular (time/divisón) el cual cambia la escala de tiempo. Así mismo se elaboró un pantalla cuadriculada para la graficación de las señales a ser observadas. Además dicha codificación cuenta con  desentramado o desempaquetado, el cual decodificará la data obtenida por el puerto srial. Una de las ventajas que contiene este osciloscopio, es que permite que los cuatro canales (2 analógicos y 2 digitales) puedan visualizarse simultáneamente. A continuación se muestra el código en processing que se elaboró.
+
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1/osciloscopioDigital_Proyectos2VR.pde
 
 
