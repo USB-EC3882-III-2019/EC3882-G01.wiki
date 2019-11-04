@@ -75,16 +75,6 @@ El Osciloscopio Digital a ser diseñado, debera recibir señales analógicas y d
 
 ![empaquetado](https://user-images.githubusercontent.com/55710626/68095141-4bf18f80-fe7d-11e9-99d5-4a6c457cbd95.jpg)
 
-B[0]            B[1]            B[2]            B[3]           B[4]
-
-00000000        00000000        00000000        00000000       00000000
-
-El protocolo a implementar se muestra a continuación:
-
-B[0]            B[1]            B[2]            B[3]           B[4]
-
-11111111        000DXXXX        XXXXXXXX        000EYYYY       YYYYYYYY
-
 Donde, D es la data digital 1, E es la data digital 2, X es el canal 1 e Y es el canal 2.
 Se visualiza que en el byte B[1] se encontraran los bits (11-8) y en el B[2] estaran los 8 bits restantes (menos significativos), ambos del primer canal. De igual forma ocurre para los bytes B[3] y B[4] que contendrán la data del segundo canal.
 
