@@ -1,7 +1,5 @@
 # Osciloscopio Digital #
 ***
-firmware/proyecto1/main.c
-https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/main.c
 
 ## Descripción ##
 *** 
@@ -73,6 +71,7 @@ A continuacion se anexa el diagrama circuital de los canales de adquisión anal�
 
 ## Empaquetado ##
 ***
+https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/main.c
 
 ## Processing ##
 ***
