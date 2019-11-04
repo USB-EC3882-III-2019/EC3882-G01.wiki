@@ -81,6 +81,9 @@ https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1
 ## Resultados Experimentales ##
 ***
 ### Digitales
+
+![salida entrada analogica](https://user-images.githubusercontent.com/55710626/68094332-b7376380-fe75-11e9-9aa5-4c24d7834a97.jpg)
+
 * Para 10Hz
 
 ![prueba osciloscopio real 10Hz](https://user-images.githubusercontent.com/55710626/68076218-33537d80-fd88-11e9-9d40-2e1cb9beeb87.jpg)
