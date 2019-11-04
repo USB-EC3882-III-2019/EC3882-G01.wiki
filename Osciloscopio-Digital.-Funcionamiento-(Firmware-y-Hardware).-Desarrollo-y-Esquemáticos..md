@@ -84,8 +84,11 @@ Donde, D es la data digital 1, E es la data digital 2, X es el canal 1 e Y es el
 Se visualiza que en el byte B[1] se encontraran los bits (11-8) y en el B[2] estaran los 8 bits restantes (menos significativos), ambos del primer canal. De igual forma ocurre para los bytes B[3] y B[4] que contendrán la data del segundo canal.
 
 Para empaquetar se ejecutarán las siguientes instrucciones:
+
 Byte B[0]
+
 Como sólo se desea mostrar únicamente los '1', 0xff ó 255(0b11111111). Se deberá realizar una operación OR entre el byte B[0] y el bit 0b11111111. Tenemos:
+
 B[0]|=0b11111111, siendo equivalente a B[0]= B[0]|0b11111111
 
 Byte B[1]
