@@ -72,9 +72,11 @@ A continuacion se anexa el diagrama circuital de los canales de adquisi√≥n anal√
 ## Empaquetado ##
 ***
 https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/main.c
+https://github.com/USB-EC3882-III-2019/EC3882-G01/blob/master/firmware/proyecto1/Events.c
 
 ## Processing ##
 ***
+
 
 ## Resultados Experimentales ##
 ***
